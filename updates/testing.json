@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "status": "published",
+  "versionName": "1.0.0",
+  "versionCode": 135,
+  "releaseDate": "2026-12-20",
+  "applicationId": "kz.itgen.aurelis",
+  "minSdk": 26,
+  "downloadUrl": "https://github.com/Donatello2332/Aurelis.Finance.Releases/releases/download/acceptance-135/Aurelis-1.0.0-acceptance-135.apk",
+  "sizeBytes": 12471794,
+  "sha256": "f8aff4fefad084e2a807c00f3585082de0ca80ff83be3329c558f7987530edda",
+  "changelog": {
+    "ru": {
+      "features": [],
+      "improvements": [],
+      "fixes": [
+        "Исправлено поведение при отмене скачивания. Aurelis возвращается к предложению обновления и позволяет начать загрузку заново."
+      ]
+    }
+  }
+}
